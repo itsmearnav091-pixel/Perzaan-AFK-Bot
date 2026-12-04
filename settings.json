@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "shulkergiftmc.play.hosting",
+    "port": 61333,
     "version": "1.21.1"
   },
   "position": {
