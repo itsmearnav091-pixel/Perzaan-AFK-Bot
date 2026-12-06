@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
-    "password": "",
+    "username": "AFK_BOT",
+    "password": "123456",
     "type": "offline"
   },
   "server": {
     "ip": "shulkermc.play.hosting",
     "port": 62609,
-    "version": "1.21.11"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
